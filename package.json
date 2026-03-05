@@ -1,0 +1,25 @@
+{
+  "name": "@webhandle/user-agent-detection",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.mjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EmergentIdeas/webhandle-user-agent-detection.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/EmergentIdeas/webhandle-user-agent-detection/issues"
+  },
+  "homepage": "https://github.com/EmergentIdeas/webhandle-user-agent-detection#readme"
+  ,"files": [
+	"README.md",
+	"*.mjs"
+  ]
+}
